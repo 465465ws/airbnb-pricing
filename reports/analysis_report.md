@@ -266,3 +266,4 @@ python src/predict_model.py # 模型训练
 ---
 
 > **作者**：张家宁 | **日期**：2025.06
+> **项目地址**：[GitHub](https://github.com/465465ws/airbnb-pricing)
